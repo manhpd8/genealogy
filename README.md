@@ -18,7 +18,7 @@ D1 local cần được nạp từ bản phát triển riêng có schema tương
 
 ## Cloudflare Workers Builds
 
-Dùng Worker riêng tên `genealogy-development`. Tạo D1 phát triển riêng và một ứng dụng Cloudflare Access cho hostname xem thử. Thiết lập Access trước khi deploy và giới hạn chính sách Allow cho người được phép xem.
+Dùng Worker riêng tên `genealogy`. Tạo D1 phát triển riêng và một ứng dụng Cloudflare Access cho hostname xem thử. Thiết lập Access trước khi deploy và giới hạn chính sách Allow cho người được phép xem.
 
 Trong phần **Settings → Builds** của Worker, kết nối repo GitHub với cấu hình sau.
 
