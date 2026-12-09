@@ -1,0 +1,287 @@
+{
+  "side": {
+    "paternal": "nội",
+    "maternal": "ngoại"
+  },
+  "spouse": {
+    "m": "Chồng",
+    "f": "Vợ"
+  },
+  "ancestor": {
+    "1": {
+      "m": "Bố",
+      "f": "Mẹ"
+    },
+    "2": {
+      "m": "Ông :side",
+      "f": "Bà :side"
+    },
+    "3": {
+      "m": "Cụ ông :side",
+      "f": "Cụ bà :side"
+    },
+    "4": {
+      "m": "Kỵ ông :side",
+      "f": "Kỵ bà :side"
+    },
+    "other": "Tổ đời thứ :n (:side)"
+  },
+  "descendant": {
+    "1": {
+      "m": "Con trai",
+      "f": "Con gái"
+    },
+    "2": "Cháu :side",
+    "3": "Chắt :side",
+    "4": "Chút :side",
+    "5": "Chít :side",
+    "other": "Hậu duệ đời thứ :n"
+  },
+  "sibling": {
+    "elder": {
+      "m": "Anh",
+      "f": "Chị"
+    },
+    "younger": {
+      "m": "Em trai",
+      "f": "Em gái"
+    }
+  },
+  "cousin": {
+    "elder": {
+      "m": "Anh họ",
+      "f": "Chị họ"
+    },
+    "younger": "Em họ"
+  },
+  "uncle": {
+    "elder": {
+      "paternal": "Bác",
+      "maternal": "Bác"
+    },
+    "younger": {
+      "paternal": {
+        "m": "Chú",
+        "f": "Cô"
+      },
+      "maternal": {
+        "m": "Cậu",
+        "f": "Dì"
+      }
+    }
+  },
+  "grand_uncle": {
+    "elder": {
+      "paternal": {
+        "m": "Ông bác",
+        "f": "Bà bác"
+      },
+      "maternal": {
+        "m": "Ông bác",
+        "f": "Bà bác"
+      }
+    },
+    "younger": {
+      "paternal": {
+        "m": "Ông chú",
+        "f": "Bà cô"
+      },
+      "maternal": {
+        "m": "Ông cậu",
+        "f": "Bà dì"
+      }
+    }
+  },
+  "elder_relative": {
+    "2": {
+      "m": "Ông",
+      "f": "Bà"
+    },
+    "3": {
+      "m": "Cụ ông",
+      "f": "Cụ bà"
+    },
+    "4": {
+      "m": "Kỵ ông",
+      "f": "Kỵ bà"
+    },
+    "other": "Bậc tổ đời thứ :n"
+  },
+  "nephew": "Cháu",
+  "grand_nephew": "Cháu",
+  "younger_relative": {
+    "3": "Chắt",
+    "4": "Chút",
+    "5": "Chít",
+    "other": "Hậu duệ đời thứ :n"
+  },
+  "distant": ":term họ",
+  "step_parent": {
+    "m": "Bố dượng",
+    "f": "Mẹ kế"
+  },
+  "child_in_law": {
+    "1": {
+      "m": "Con rể",
+      "f": "Con dâu"
+    },
+    "2": {
+      "m": "Cháu rể",
+      "f": "Cháu dâu"
+    },
+    "3": {
+      "m": "Chắt rể",
+      "f": "Chắt dâu"
+    },
+    "other": {
+      "m": "Rể đời thứ :n",
+      "f": "Dâu đời thứ :n"
+    }
+  },
+  "nephew_in_law": {
+    "m": "Cháu rể",
+    "f": "Cháu dâu"
+  },
+  "sibling_in_law": {
+    "elder": {
+      "m": "Anh rể",
+      "f": "Chị dâu"
+    },
+    "younger": {
+      "m": "Em rể",
+      "f": "Em dâu"
+    }
+  },
+  "cousin_in_law": {
+    "elder": {
+      "m": "Anh rể họ",
+      "f": "Chị dâu họ"
+    },
+    "younger": {
+      "m": "Em rể họ",
+      "f": "Em dâu họ"
+    }
+  },
+  "uncle_spouse": {
+    "elder": {
+      "paternal": "Bác",
+      "maternal": "Bác"
+    },
+    "younger": {
+      "paternal": {
+        "m": "Dượng",
+        "f": "Thím"
+      },
+      "maternal": {
+        "m": "Dượng",
+        "f": "Mợ"
+      }
+    }
+  },
+  "in_law": ":term :spouse",
+  "sibling_short": {
+    "elder": {
+      "m": "Anh",
+      "f": "Chị"
+    },
+    "younger": "Em"
+  },
+  "step_child": "Con riêng của :spouse",
+  "co_sibling_in_law": {
+    "elder": {
+      "m": "Anh cọc chèo",
+      "f": "Chị dâu"
+    },
+    "younger": {
+      "m": "Em cọc chèo",
+      "f": "Em dâu"
+    }
+  },
+  "co_parent_in_law": "Thông gia",
+  "elder_generation": {
+    "elder": "Bác",
+    "younger": {
+      "m": "Chú",
+      "f": "Cô"
+    }
+  },
+  "relation": {
+    "side": ":term bên :side",
+    "sibling_of_parent": ":sibling của :parent",
+    "child_of_sibling": "Con của :sibling",
+    "spouse_of": {
+      "m": "Chồng của :relative",
+      "f": "Vợ của :relative"
+    },
+    "of_spouse": ":relative của :spouse",
+    "of": ":relative của :of"
+  },
+  "regions": {
+    "nam": {
+      "ancestor": {
+        "1": {
+          "m": "Ba",
+          "f": "Má"
+        },
+        "3": {
+          "m": "Ông cố :side",
+          "f": "Bà cố :side"
+        }
+      },
+      "step_parent": {
+        "m": "Ba dượng",
+        "f": "Mẹ kế"
+      },
+      "uncle": {
+        "elder": {
+          "paternal": {
+            "m": "Bác",
+            "f": "Cô"
+          },
+          "maternal": {
+            "m": "Cậu",
+            "f": "Dì"
+          }
+        }
+      },
+      "grand_uncle": {
+        "elder": {
+          "paternal": {
+            "m": "Ông bác",
+            "f": "Bà cô"
+          },
+          "maternal": {
+            "m": "Ông cậu",
+            "f": "Bà dì"
+          }
+        }
+      },
+      "elder_relative": {
+        "3": {
+          "m": "Ông cố",
+          "f": "Bà cố"
+        }
+      },
+      "uncle_spouse": {
+        "elder": {
+          "paternal": {
+            "m": "Dượng",
+            "f": "Bác"
+          },
+          "maternal": {
+            "m": "Dượng",
+            "f": "Mợ"
+          }
+        }
+      },
+      "co_sibling_in_law": {
+        "elder": {
+          "m": "Anh đồng hao"
+        },
+        "younger": {
+          "m": "Em đồng hao"
+        }
+      }
+    }
+  }
+}

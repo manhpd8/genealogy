@@ -1,0 +1,16 @@
+@import "tailwindcss";
+body { @apply bg-stone-100 text-stone-900; }
+header { @apply bg-emerald-950 text-white; }
+nav, main { @apply mx-auto max-w-5xl p-5; }
+nav { @apply flex flex-wrap items-center gap-x-6 gap-y-3; }
+main a { @apply text-emerald-800 underline underline-offset-4; }
+h1 { @apply mb-5 text-3xl font-bold; }
+h2 { @apply my-4 text-xl font-semibold; }
+form, section { @apply my-4 rounded-lg border border-stone-200 bg-white p-4; }
+label { @apply block text-sm font-medium; }
+input:not([type=checkbox]), select, textarea { @apply block w-full rounded border border-stone-400 bg-white px-3 py-2; }
+button { @apply rounded bg-emerald-800 px-4 py-2 font-medium text-white; }
+li { @apply py-1; }
+fieldset { @apply grid gap-4 sm:grid-cols-2; }
+details { @apply border-l border-stone-300 pl-4; }
+summary { @apply cursor-pointer; }
