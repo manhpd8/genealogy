@@ -3,19 +3,27 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const vars = ['GENEALOGY_DEV_D1_ID', 'ACCESS_HOST', 'ACCESS_TEAM', 'ACCESS_AUD'];
-const missing = vars.filter(key => !process.env[key]);
+const values = Object.fromEntries(vars.map(key => [key, process.env[key]?.trim()]));
+const missing = vars.filter(key => !values[key]);
 if (missing.length) throw new Error('Missing Workers Builds variables: ' + missing.join(', '));
 
-const { GENEALOGY_DEV_D1_ID, ACCESS_HOST, ACCESS_TEAM, ACCESS_AUD } = process.env;
+const { GENEALOGY_DEV_D1_ID, ACCESS_HOST, ACCESS_TEAM, ACCESS_AUD } = values;
 if (!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(GENEALOGY_DEV_D1_ID) ||
     GENEALOGY_DEV_D1_ID === '00000000-0000-4000-8000-000000000001') {
   throw new Error('Use the ID of a separate development D1 database.');
 }
+const invalid = [];
 if (!/^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/i.test(ACCESS_HOST) ||
-    ACCESS_HOST.endsWith('.workers.dev') || !/^[a-z0-9-]+$/.test(ACCESS_TEAM) ||
-    !/^[a-f0-9]{64}$/i.test(ACCESS_AUD)) {
-  throw new Error('Set the Access-protected custom hostname, Cloudflare Access team and audience.');
+    ACCESS_HOST.toLowerCase().endsWith('.workers.dev')) {
+  invalid.push('ACCESS_HOST: enter the protected custom hostname only (no https:// or path)');
 }
+if (!/^[a-z0-9-]+$/.test(ACCESS_TEAM)) {
+  invalid.push('ACCESS_TEAM: enter only the team name before .cloudflareaccess.com');
+}
+if (!/^[a-f0-9]{64}$/i.test(ACCESS_AUD)) {
+  invalid.push('ACCESS_AUD: copy the 64-character hexadecimal Application Audience from Cloudflare Access');
+}
+if (invalid.length) throw new Error('Invalid Workers Builds variables:\n' + invalid.join('\n'));
 
 const root = new URL('../', import.meta.url);
 const config = JSON.parse(await readFile(new URL('wrangler.jsonc', root), 'utf8'));
